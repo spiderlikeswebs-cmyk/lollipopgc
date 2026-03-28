@@ -1,37 +1,61 @@
 document.addEventListener('DOMContentLoaded', () => {
-    createParticles();
-});
-
-function createParticles() {
-    const container = document.getElementById('particles-container');
-    const particleCount = 20; // Number of floating bubbles
+    // Reveal animations on scroll using Intersection Observer
+    const reveals = document.querySelectorAll('.service-card, .hero-content, .hero-visual, h2, .section-head');
     
-    const colors = ['#FFD1DC', '#E0BBE4', '#957DAD', '#D291BC', '#b5e2fa', '#ffffff'];
+    // Add reveal class dynamically to elements
+    reveals.forEach(el => el.classList.add('reveal'));
 
-    for (let i = 0; i < particleCount; i++) {
-        const particle = document.createElement('div');
-        particle.classList.add('particle');
-        
-        // Randomize properties
-        const size = Math.random() * 40 + 20; // 20px to 60px
-        const posX = Math.random() * 100; // 0% to 100%
-        const delay = Math.random() * 10; // 0s to 10s delay
-        const duration = Math.random() * 15 + 10; // 10s to 25s duration
-        const color = colors[Math.floor(Math.random() * colors.length)];
-        
-        // Apply styles
-        particle.style.width = `${size}px`;
-        particle.style.height = `${size}px`;
-        particle.style.left = `${posX}%`;
-        particle.style.animationDelay = `${delay}s`;
-        particle.style.animationDuration = `${duration}s`;
-        particle.style.background = color;
-        
-        // Add minimal blur to some particles for depth
-        if (Math.random() > 0.5) {
-            particle.style.filter = 'blur(2px)';
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    reveals.forEach(reveal => revealObserver.observe(reveal));
+
+    // Navbar state on scroll
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 80) {
+            nav.style.padding = '0.8rem 0';
+            nav.style.background = 'rgba(255, 255, 255, 0.98)';
+            nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.05)';
+        } else {
+            nav.style.padding = '1.2rem 0';
+            nav.style.background = 'rgba(255, 255, 255, 0.8)';
+            nav.style.boxShadow = 'none';
         }
+    });
 
-        container.appendChild(particle);
-    }
-}
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Button hover subtle animation enhancement
+    document.querySelectorAll('.btn').forEach(btn => {
+        btn.addEventListener('mouseenter', () => {
+            btn.style.transform = 'translateY(-5px) scale(1.02)';
+        });
+        btn.addEventListener('mouseleave', () => {
+            btn.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+
+    console.log('PR Enterprises: Website Framework Initialized.');
+});

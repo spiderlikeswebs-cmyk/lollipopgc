@@ -1,52 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lollipop GC 🍭 | Welcome</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <title>PR Enterprises | Electricals, RO Purifiers & Home Appliances</title>
+    <meta name="description" content="Official site of PR Enterprises. Premier solutions for Electricals, RO Water Purifiers, Kitchen Chimneys, ACs, Washing Machines and more.">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="background-animation" id="particles-container"></div>
 
-    <main class="glass-container fade-in-up">
-        <header class="header">
-            <div class="logo-container">
-                <img src="logo.jpg" alt="Lollipop GC Logo" class="logo-img floating-breathing">
-                <div class="logo-glow"></div>
+    <nav>
+        <div class="container nav-flex">
+            <div class="brand-logo">PR <span>ENTERPRISES</span></div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="tel:+919934963989" class="nav-cta">Call 9934963989</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge">Expert Home Solutions</span>
+                <h1 class="hero-title">Better Living with <br><span>PR Enterprises.</span></h1>
+                <p class="hero-desc">Your ultimate destination for premium Electricals, RO Water Purifiers, Chimneys, and expert appliance services.</p>
+                <div class="hero-btns" style="gap: 1rem; flex-wrap: wrap;">
+                    <a href="#services" class="btn btn-primary">Our Services</a>
+                    <a href="https://wa.me/919934963989" class="btn btn-secondary" style="background: #25D366; color: white; border-color: #25D366;">WhatsApp</a>
+                    <a href="#contact" class="btn btn-secondary">Book Repair</a>
+                </div>
             </div>
-        </header>
+            <div class="hero-visual">
+                <img src="hero.png" alt="Electrical Service & Home Appliances" style="width:100%; border-radius:32px; box-shadow: var(--shadow-bold);">
+            </div>
+        </div>
+    </header>
 
-        <section class="hero">
-            <h1 class="title">Welcome to <span class="gradient-text">Lollipop GC 🍭</span></h1>
-            <p class="subtitle">A cozy, dreamy world of softness & joy. Step into the sweetness.</p>
-        </section>
+    <section id="services">
+        <div class="container">
+            <div class="section-head">
+                <span class="hero-badge" style="background: rgba(15, 23, 42, 0.05); color: var(--text-header);">Premium Service Matrix</span>
+                <h2 style="font-size: 3.5rem; margin-bottom: 1.5rem; letter-spacing: -2px;">Complete Home <br><span>Technical Ecosystem.</span></h2>
+                <p>We provide end-to-end solutions for all your electrical and appliance needs, powered by over a decade of technical expertise.</p>
+            </div>
+            
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_electrical.png" alt="Electrical Panel">
+                    </div>
+                    <h3>Electricals</h3>
+                    <p>Advanced home wiring, LED lighting design, high-frequency panels, and industrial-grade electrical audits.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_ro.png" alt="RO Water Purifier">
+                    </div>
+                    <h3>RO Purifiers</h3>
+                    <p>Multi-stage RO installation, ultra-filtration, AMC plans, and real-time water quality testing.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_chimney.png" alt="Kitchen Range Hood">
+                    </div>
+                    <h3>Kitchen Chimneys</h3>
+                    <p>Installation of smart chimneys, professional deep cleaning, and specialized duct maintenance.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_geyser.png" alt="Water Heater Geyser">
+                    </div>
+                    <h3>Geysers</h3>
+                    <p>Next-gen storage and instant geyser installation with premium safety pressure valves.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_ac.png" alt="Air Conditioner">
+                    </div>
+                    <h3>AC Services</h3>
+                    <p>Comprehensive split and window AC solutions, intelligent gas filling, and energy-efficient duct cleaning.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_washing.png" alt="Washing Machine">
+                    </div>
+                    <h3>Washing Machines</h3>
+                    <p>Technical repair for direct drive and belt-driven machines, focusing on long-term drum health.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_microwave.png" alt="Microwave Oven">
+                    </div>
+                    <h3>Microwave/OTG</h3>
+                    <p>Precise magnetron replacement, electrical circuit repair, and door seal verification.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-image-container">
+                        <img src="service_fan.png" alt="Ceiling Fan">
+                    </div>
+                    <h3>Fans & Cooling</h3>
+                    <p>Premium fan installations, industrial air coolers, and exhaustion units for large spaces.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-image-container">
+                        <img src="service_cctv.png" alt="CCTV Camera">
+                    </div>
+                    <h3>CCTV Cameras</h3>
+                    <p>Advanced surveillance solutions. Installation, configuration, and maintenance of high-definition security systems.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-image-container">
+                        <img src="service_inverter.png" alt="Home Inverter Battery">
+                    </div>
+                    <h3>Inverters & Batteries</h3>
+                    <p>High-capacity battery systems, smart micro-inverters, and proactive energy backup maintenance.</p>
+                    <a href="#contact" class="btn-card">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section class="actions">
-            <a href="https://ig.me/j/Abbt8Z6oaTP_H0Y9/" target="_blank" rel="noopener" class="btn btn-primary glass-btn">
-                <span class="btn-text">Join Now 🍬</span>
-                <span class="btn-glow"></span>
-            </a>
+    <section style="background: var(--bg-alt); padding: 8rem 0;">
+        <div class="container hero-grid">
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=800" alt="Certified Technicians" style="width:100%; border-radius:32px;">
+            </div>
+            <div class="hero-content">
+                <h2 style="font-size: 3rem; margin-bottom: 2rem;">Why PR Enterprises?</h2>
+                <ul style="list-style: none; display: grid; gap: 1.5rem;">
+                    <li style="display:flex; align-items:center; gap:1rem; font-weight:600;">
+                        <span style="color:var(--accent-blue); font-size:1.5rem;">✓</span> Certified Master Technicians
+                    </li>
+                    <li style="display:flex; align-items:center; gap:1rem; font-weight:600;">
+                        <span style="color:var(--accent-blue); font-size:1.5rem;">✓</span> 100% Genuine Spare Parts
+                    </li>
+                    <li style="display:flex; align-items:center; gap:1rem; font-weight:600;">
+                        <span style="color:var(--accent-blue); font-size:1.5rem;">✓</span> Same-Day Service Guarantee
+                    </li>
+                    <li style="display:flex; align-items:center; gap:1rem; font-weight:600;">
+                        <span style="color:var(--accent-blue); font-size:1.5rem;">✓</span> Transparent Fixed Pricing
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
-            <a href="https://instagram.com/gianseekstruth" target="_blank" rel="noopener"
-                class="btn btn-secondary glass-btn-secondary">
-                <span class="btn-text">Contact Admin 🍓</span>
-            </a>
-        </section>
+    <section id="contact" style="background: var(--bg-alt); padding: 8rem 0;">
+        <div class="container" style="text-align: center;">
+            <h2 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Need a Quick<span> Service?</span></h2>
+            <p style="margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;">Connect with our certified technicians today. We guarantee 60-minute response times for emergencies.</p>
+            <div class="hero-btns" style="justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
+                <a href="tel:+919934963989" class="btn btn-primary">Call 9934963989</a>
+                <a href="https://wa.me/919934963989" class="btn btn-secondary" style="background: #25D366; color: white; border-color: #25D366;">WhatsApp Us</a>
+                <a href="tel:+919868053045" class="btn btn-secondary">Alt: 9868053045</a>
+            </div>
+        </div>
+    </section>
 
-        <footer class="footer">
-            <p>Made with 💖 & ☁️</p>
-        </footer>
-    </main>
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <div class="brand-logo" style="color: white; margin-bottom: 1.5rem;">PR <span>ENTERPRISES</span></div>
+                <p style="color: rgba(255,255,255,0.5);">Reliable home appliance and electrical services since 2010. Quality you can trust.</p>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <a href="#" class="footer-link">Electricals</a>
+                <a href="#" class="footer-link">RO Purifier</a>
+                <a href="#" class="footer-link">Air Conditioner</a>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <a href="#" class="footer-link">About Us</a>
+                <a href="#" class="footer-link">Reviews</a>
+                <a href="#" class="footer-link">Contact</a>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <p style="color: white; margin-bottom: 1rem;">Primary: +91 99349 63989</p>
+                <p style="color: white; margin-bottom: 1rem;">Secondary: +91 98680 53045</p>
+            </div>
+        </div>
+        <div class="container" style="margin-top: 5rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; color: rgba(255,255,255,0.5);">
+            &copy; 2026 PR Enterprises. All rights reserved.
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
-
 </html>
